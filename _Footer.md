@@ -1,1 +1,0 @@
-i am quite proud of the amythyst textures
